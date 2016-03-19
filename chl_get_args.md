@@ -19,7 +19,7 @@ The *chl_get_args* function is used to get the arguments [arguments] associated 
 
 ### Return value
 
-*1* if function is found, *0* if function is not found.
+On success: *the number of arguments found*, *0* if no arguments could be found.
 
 ***
 
