@@ -5,7 +5,7 @@ chl_func, CHL function
 ### Declaration
 
 ```c 
-void chl_func(char * name, char * args);
+char chl_func(char * name, char * args);
 ```
 
 ### Description
@@ -19,7 +19,7 @@ The *chl_func* function is used to call a CHL function with the alias [name] and
 
 ### Return value
 
-No return value.
+*1* if function is found, *0* if function is not found.
 
 ***
 
