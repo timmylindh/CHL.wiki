@@ -7,35 +7,35 @@ This is the standard Application Programming Interface for CHL. This page lists 
 #### CHL inline functions
 
 - [chl_func_append()](https://github.com/it4e/CHL/wiki/chl_func_append)
-- [chl_func()]()
-- [chl_get_args()]()
-- [chl_next_arg()]()
+- [chl_func()](https://github.com/it4e/CHL/wiki/chl_func)
+- [chl_get_args()](https://github.com/it4e/CHL/wiki/chl_get_args)
+- [chl_next_arg()](https://github.com/it4e/CHL/wiki/chl_next_arg)
 
 #### Cookies
 
-- [chl_cookies()]()
-- [chl_delete_cookie()]()
-- [chl_set_cookie()]()
+- [chl_cookies()](https://github.com/it4e/CHL/wiki/chl_cookies)
+- [chl_delete_cookie()](https://github.com/it4e/CHL/wiki/chl_delete_cookie)
+- [chl_set_cookie()](https://github.com/it4e/CHL/wiki/chl_set_cookie)
 
 #### Error handling
 
-- [chl_error_append()]()
-- [chl_print_errors()]()
+- [chl_error_append()](https://github.com/it4e/CHL/wiki/chl_error_append)
+- [chl_print_errors()](https://github.com/it4e/CHL/wiki/chl_print_errors)
 
 #### HTTP Headers
 
-- [chl_get_header()]()
-- [chl_print_headers()]()
-- [chl_set_default_headers()]()
-- [chl_set_header()]()
+- [chl_get_header()](https://github.com/it4e/CHL/wiki/chl_get_header)
+- [chl_print_headers()](https://github.com/it4e/CHL/wiki/chl_print_headers)
+- [chl_set_default_headers()](https://github.com/it4e/CHL/wiki/chl_set_default_headers)
+- [chl_set_header()](https://github.com/it4e/CHL/wiki/chl_set_header)
 
 #### POST and GET data
 
-- [chl_get()]()
-- [chl_post()]()
+- [chl_get()](https://github.com/it4e/CHL/wiki/chl_get)
+- [chl_post()](https://github.com/it4e/CHL/wiki/chl_post)
 
 #### Views and view components
 
-- [chl_import()]()
-- [chl_view()]()
+- [chl_import()](https://github.com/it4e/CHL/wiki/chl_import)
+- [chl_view()](https://github.com/it4e/CHL/wiki/chl_view)
 
