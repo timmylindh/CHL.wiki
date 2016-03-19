@@ -1,6 +1,6 @@
 As *CHL is open-source*, people are able to contribute with their own APIs, plugins and code which means that *CHL* is constantly upgraded and provided with new features. Do you have an idea for a new CHL feature and want to contribute?
 
-See [contribute](https://github.com/it4e/CHL/blob/master/CONTRIBUTE.md).
+See [contribute](https://github.com/it4e/CHL/wiki/Contribute).
 
 [Install](https://github.com/it4e/CHL/wiki/Setup).
 
