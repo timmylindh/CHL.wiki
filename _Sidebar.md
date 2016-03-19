@@ -2,6 +2,6 @@ As *CHL is open-source*, people are able to contribute with their own APIs, plug
 
 See [contribute](https://github.com/it4e/CHL/wiki/Contribute).
 
-[Install](https://github.com/it4e/CHL/wiki/Setup).
-
+[Setup](https://github.com/it4e/CHL/wiki/Setup).
+[API](https://github.com/it4e/CHL/wiki/).
 How to use CHL: [tutorial](https://github.com/it4e/CHL/wiki/Tutorial).
