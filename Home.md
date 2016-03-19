@@ -6,7 +6,7 @@ This is the standard Application Programming Interface for CHL. This page lists 
 
 #### CHL inline functions
 
-- [chl_func_append()]()
+- [chl_func_append()](https://github.com/it4e/CHL/wiki/chl_func_append)
 - [chl_func()]()
 - [chl_get_args()]()
 - [chl_next_arg()]()
