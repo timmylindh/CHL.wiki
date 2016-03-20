@@ -172,8 +172,8 @@ As you can see the *CHL functions* are very self-descriptive. First of all we in
 
 (Note that you can click on the function names)
 
-> [*chl_set_default_headers()*](): defines the default HTTP headers to make the website work (content-type e.t.c).<br>
-> [*chl_print_headers()*](): prints out the default HTTP headers (and the ones you have set yourself).
+> [*chl_set_default_headers()*](https://github.com/it4e/CHL/wiki/chl_set_default_headers): defines the default HTTP headers to make the website work (content-type e.t.c).<br>
+> [*chl_print_headers()*](https://github.com/it4e/CHL/wiki/chl_print_headers): prints out the default HTTP headers (and the ones you have set yourself).
 
 **printf()**: I am sure you know what this line does since it is a *standard C function*, but the thing to *note* here however is that *every output* to your web application should be made to *standard output* (stdout), just as in any other C program.
 
@@ -189,6 +189,6 @@ Make sure the compiled file *'index.chl'* is in your web server directory. Type 
 
 *In your browser window*
 ```html
-Hello World!
+Hello world!
 ```
 
