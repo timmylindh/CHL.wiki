@@ -127,15 +127,22 @@ This should have hopefully given you a clear image of how CHL web applications a
 
 ## <a name="compileandlink">Compiling and linking</a>
 
-Compiling a *CHL program* does not differ from compiling for any other library in C. *CHL* uses the statically linked library *'libchl.a'*, which can be found in *'/usr/lib/chl/libchl.a'*, and should be linked with the compiler everytime you compile and link a source file.
+Compiling a *CHL program* does not differ from compiling for any other library in C. The *CHL core* uses the statically linked library *'libchl.a'*, which can be found in *'/usr/lib/chl/libchl.a'*, and should be linked with the compiler everytime you compile and link a source file. As your code may also contain functions defined in libraries other  than *libchl* *(CHL plugins)*, it is a good idea to include *all of the CHL libraries*, in */usr/lib/chl*, when compiling.
 
-When compiling and linking with *gcc* we will make use of the *-l* and *-L* flags to ensure that *gcc* knows of our library and location. Use the following command to compile your CHL source files:
+When compiling and linking with *gcc* we will use the path *'/usr/lib/chl/*'* to ensure that *gcc* knows of all of the libraries. Use the following command to compile your CHL source files:
 
 ```bash
-gcc source_files -lchl -L/usr/lib/chl
+gcc source_files /usr/lib/chl/*
 ```
 
 For instance, if you want to compile the files *main.c* and *funcs.c* to the CHL controller file *'index.chl'*:
+
+```bash
+gcc main.c funcs.c /usr/lib/chl/* -o index.chl
+```
+
+Although, if you are absolutely sure that you will only be using functions defined in *libchl*, you may as well do this:
+
 ```bash
 gcc main.c funcs.c -lchl -L/usr/lib/chl -o index.chl
 ```
