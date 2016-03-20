@@ -15,7 +15,7 @@ The *chl_func_append()* function is used to make a function [function] available
 ### Arguments
 
 - name: the alias for the function that will be used in view.
-- function: a pointer to a function taking a single *char ** argument and returning void
+- function: a pointer to a function taking a single *char ** argument and returning void.
 
 ### Return value
 
