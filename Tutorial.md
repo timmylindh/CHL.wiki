@@ -38,7 +38,7 @@ As *CHL is open-source*, people are able to contribute with their own APIs, plug
 
 Web applications written in C must somehow be executed by the Web server, since C is a compiled langauge. To make this possible CHL is based on CGI (Common Gateway Interface), which in short means that the server executes your program and passes it data through environment variables. CHL does all the parsing and handling of CGI in the background, and provides you with some easy to use functions instead. 
 
-Curious huh? Feel free to take a look through the [source code](https://github.com/it4e/CHL/tree/master/core), or maybe even [contribute](https://github.com/it4e/CHL/wiki/Contribute) yourself? *(although I strongly recommend you read this tutorial first).*
+Curious huh? Feel free to take a look through the [source code](https://github.com/it4e/CHL/blob/master/core/src), or maybe even [contribute](https://github.com/it4e/CHL/wiki/Contribute) yourself? *(although I strongly recommend you read this tutorial first).*
 
 ## <a name="structuremain">Structure</a>
 
@@ -175,7 +175,7 @@ int main() {
 }
 ```
 
-As you can see the *CHL functions* are very self-descriptive. First of all we include the *standard CHL header* [chl/chl.h](https://github.com/it4e/CHL/blob/master/chl.h), which contains all of the functions available in the *CHL API*.
+As you can see the *CHL functions* are very self-descriptive. First of all we include the *standard CHL header* [chl/chl.h](https://github.com/it4e/CHL/blob/master/core/chl.h), which contains all of the functions available in the *CHL API*.
 
 (Note that you can click on the function names)
 
