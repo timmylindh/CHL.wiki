@@ -2,6 +2,8 @@
 
 *Contributing to CHL* is very straight-forward, and if you have ever used *Github* before it should feel familiar. Below is a guide on how *CHL features* are written, and which regulations you must follow, as well as a guide on how contributions to *CHL are made*.
 
+It is recommended that you have read the [tutorial](https://github.com/it4e/CHL/wiki/Tutorial) before contributing.
+
 ## Contents
 
 > #### [Contributing to CHL](#contributingtochl)
