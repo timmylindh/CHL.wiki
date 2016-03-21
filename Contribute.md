@@ -12,6 +12,10 @@ It is recommended that you have read the [tutorial](https://github.com/it4e/CHL/
 
 > #### [Bugs, Fixes and Improvements](#tweaking)
 
+> #### [Features and Plugins](#featuresandplugins)
+   - [Directory Structure](#dirstructure)
+   - [Rules and Regulations](#rulesandregulations)
+
 ## <a name="contributingtochl">Contributing to CHL</a>
 
 *Github* provides you with all the tools you need to make proper and successful contributions to the *CHL repository*.
@@ -33,3 +37,47 @@ To send a pull request you just hit the button saying *'New pull request'*.
 You can view all of the things that needs a little bit of tweaking in the [issues page](https://github.com/it4e/CHL/issues). Once you have made any improvements or changes to the code you should issue a pull request and wait for the administrator to review your code. If the code is good and is working correctly, it will most certainly be publicly merged to the main *CHL repository*. 
 
 See: [contributing to CHL](#contributingtochl).
+
+## <a name="featuresandplugins">Features and Plugins</a>
+
+When constructing new *features and plugins for CHL* there are a few regulations and standards you must follow. These are things like *directory and file structure*, *rules for function names* and *rules for usage of external libraries other than 'libchl'*.
+
+#### <a name="dirstructure">Directory Structure</a>
+
+In the *CHL repository* there is a folder named *plugins*, which contains all of the *CHL plugins*.
+To start off with creating a plugin for *CHL*, you should initialize a folder with the name of the plugin inside of the *plugins* directory.
+
+```bash
+mkdir chl/plugins/plugin_name
+```
+
+This folder will contain all of the files related to the plugin. 
+
+Inside of your newly created folder you should create two additional folders:
+
+> **src**: will contain all of the source files and *non-applicable* header files.<br>
+> **libs**: will contain all of the external libraries needed for the plugin, for instance *libmysql* if you were creating a *MySQL plugin*.
+
+When I say that the *src* folder should contain only the *non-applicable* header files, I mean the header files declaring **all** of the functions and variables in the source files. You will be creating a separate header file for all of the functions only *made for production*, which will be put directly into the *plugin folder*.
+
+> plugins/plugin_name/
+   - src/
+   - libs/
+   - production_header.h
+
+#### <a name="rulesandregulations">Rules and Regulations</a>
+
+These are the rules and regulations you *must* follow when constructing plugins for *CHL*.
+
+- The code should be *well-commented and documented*, and the functions as *self-descriptive* as possible. 
+
+- Non-applicable functions which will not be used in production may take any name, but when it comes to functions made for production the name must start with the *'chl_'* suffix. For instance *chl_mysql_connect*.
+
+- There *must* be exactly one header file per source file, declaring all the functions and objects inside the source.
+
+- There *must* be exactly one header file for production, which should be put directly into the *plugin folder*. This header file may only contain functions following the above regulation stating that functions must be suffixed with *'chl_'*.
+
+Once you have created your plugin, or made any changes to it, send off a pull request.
+
+See: [contributing to CHL](#contributingtochl).
+
