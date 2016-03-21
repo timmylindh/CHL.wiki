@@ -129,7 +129,7 @@ This should have hopefully given you a clear image of how CHL web applications a
 
 ## <a name="compileandlink">Compiling and linking</a>
 
-Compiling a *CHL program* does not differ from compiling for any other library in C. The *CHL core* uses the statically linked library *'libchl.a'*, which can be found in *'/usr/lib/chl/libchl.a'*, and should be linked with the compiler everytime you compile and link a source file. As your code may also contain functions defined in libraries other  than *libchl* *(CHL plugins)*, it is a good idea to include *all of the CHL libraries*, in */usr/lib/chl*, when compiling.
+Compiling a *CHL program* does not differ from compiling with any other library in C. *CHL* uses the statically linked library *'libchl.a'*, which can be found in *'/usr/lib/chl/libchl.a'*, and should be linked with the compiler everytime you compile and link a source file. As your code may also contain functions defined in libraries other  than *libchl* *(CHL plugins dependencies)*, it is a good idea to include *all of the libraries* in */usr/lib/chl*.
 
 When compiling and linking with *gcc* we will use the path *'/usr/lib/chl/*'* to ensure that *gcc* knows of all of the libraries. Use the following command to compile your CHL source files:
 
