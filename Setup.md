@@ -51,7 +51,7 @@ service apache2 restart
 
 #### <a name="apachedownloadgit">Using Git</a>
 
-This how you download a copy of CHL using Git and a terminal. If you prefer to do it manually, see [manual download](#apachemandownload)
+This is how you download a copy of CHL using Git and a terminal. If you prefer to do it manually, see [manual download](#apachemandownload)
 
 Clone CHL: https://github.com/it4e/CHL
 
@@ -63,7 +63,7 @@ This will create a folder named *'CHL'*, in your current working directory
 
 #### <a name="apachemandownload">Manual Download</a>
 
-You can download CHL as a zip file manually, using the link https://github.com/it4e/CHL/archive/master.zip.
+You can download CHL as a zip or tar.gz file manually, from the [releases page](https://github.com/it4e/CHL/releases).
 Unzip it and you are good to go.
 
 ### <a name="apacheinstall">3. Installation</a>
