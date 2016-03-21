@@ -1,4 +1,6 @@
-This will be an in depth tutorial on the structure of *CHL web applications*, and a walk through on how to get started and how to use the *CHL API* properly. The tutorial is divided into various sections, which you can have a look on here: [contents](#contents). The first section is a quick introduction to let you know what *CHL* is all about and what it can do for you. The next section will go through the whole structure of *CHL*, teaching you how to cooperate different types of files to end up with a good working and good structured *CHL web application*. We will then dwell deeper and deeper into the *CHL API* for your pleasure.
+This will be an in depth tutorial on the structure of *CHL web applications*, and a walk through on how to get started and how to use the *CHL API* properly. The tutorial is divided into various sections, which you can have a look on here: [contents](#contents). 
+
+The first section is a quick introduction to let you know what *CHL* is all about and what it can do for you. The next section will go through the whole structure of *CHL*, teaching you how to cooperate different types of files to end up with a good working and good structured *CHL web application*. We will then dwell deeper and deeper into the *CHL API* for your pleasure.
 
 Before you start reading this tutorial, make sure you have CHL installed and that everything is properly set up. [Setting up CHL](https://github.com/it4e/CHL/wiki/Setup).
 
