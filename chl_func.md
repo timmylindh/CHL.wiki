@@ -1,6 +1,6 @@
 ### Name
 
-> \<chl.h\>
+> \<chl/chl.h\>
 
 chl_func, CHL function
 
