@@ -71,11 +71,11 @@ These are the rules and regulations you *must* follow when constructing plugins 
 
 - The code should be *well-commented and documented*, and the functions as *self-descriptive* as possible. 
 
-- Non-applicable functions which will not be used in production may take any name, but when it comes to functions made for production the name must start with the *'chl_'* suffix. For instance *chl_mysql_connect*.
+- Non-applicable functions which will not be used in production may take any name, but when it comes to functions made for production the name must start with the *'chl_'* prefix. For instance *chl_mysql_connect*.
 
 - There *must* be exactly one header file per source file, declaring all the functions and objects inside the source.
 
-- There *must* be exactly one header file for production, which should be put directly into the *plugin folder*. This header file may only contain functions following the above regulation stating that functions must be suffixed with *'chl_'*.
+- There *must* be exactly one header file for production, which should be put directly into the *plugin folder*. This header file may only contain functions following the above regulation stating that functions must be prefixed with *'chl_'*.
 
 Once you have created your plugin, or made any changes to it, send off a pull request.
 
