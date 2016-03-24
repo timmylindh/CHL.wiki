@@ -1,4 +1,4 @@
-This is the standard Application Programming Interface for CHL. This page lists all of the available functions declared in the standard CHL [header file](https://github.com/it4e/CHL/blob/master/chl.h), and in any other header file related to CHL *(plugins)*. 
+This is the standard Application Programming Interface for CHL. This page lists all of the available functions declared in the standard CHL [header file](https://github.com/it4e/CHL/blob/master/core/chl.h), and in any other header file related to CHL *(plugins)*. 
 
 Click on any of the functions to view a more detailed page of them.
 
