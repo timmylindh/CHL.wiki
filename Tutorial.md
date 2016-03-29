@@ -24,6 +24,10 @@ Before you start reading this tutorial, make sure you have CHL installed and tha
   - [A Step in the right direction](#astepintherightdirection)
   - [main.c: Controller File](#helloworldfile)
 
+> #### [Utilizing Views](#utilizingviews)
+  - [Concept](#viewsconcept)
+  - [Hello World, View Style](#helloworldviewstyle)
+
 ## <a name="intro">Introduction</a>
 
 ### <a name="whatischl">What is CHL?</a>
@@ -201,3 +205,68 @@ Make sure the compiled file *'index.chl'* is in your web server directory. Type 
 Hello world!
 ```
 
+## <a name="utilizingviews">Utilizing Views</a>
+
+The usage of views is a great way to split the backend logic from the more abstract frontend. The backend code is put into the [CHL Controller File](#controllerfile), whereas everything visible is implemented through the [view file](#viewfile)(s). This concept makes for great code and readability, which are very important factors when working with larger projects.
+
+### <a name="viewsconcept">Concept</a>
+
+You shall create *one controller file* for every page on your site, whereas you may create as many *view files* per controller as you want. However, only *one* single view file may be used at once. You import view files using the [*chl_view()*](https://github.com/it4e/CHL/wiki/chl_view) function.
+
+For instance, let's assume you have a page which should have a certain look depending on if the user is logged in or not. The implementation of this in *CHL* would be to create *two view files*, one for logged in users (*loggedin.vw*) and one for standard users (*standard.vw*). The controller file would then check whether the user is logged in, and import the corresponding *view file*.
+
+```c
+// PSEUDO CODE
+if user is logged in
+    chl_view("loggedin.vw");
+else
+    chl_view("standard.vw");
+```
+
+
+### <a name="helloworldviewstyle">Hello World, View Style</a>
+
+> #### main.c (CHL Controller file)
+
+```c
+#include <chl/chl.h>
+
+int main() {
+    chl_view("hello.vw"); // Import view hello.vw
+    return 0;
+}
+```
+
+> #### hello.vw (CHL View file)
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        Hello World!
+    </body>
+</html>
+```
+
+First of all we create a controller file *'main.c'* which imports the view file *'hello.vw'*. As you can see, in comparison to our first [hello world application](#helloworld), we do not use the functions [*chl_set_default_headers()*](https://github.com/it4e/CHL/wiki/chl_set_default_headers) and [*chl_print_headers()*](https://github.com/it4e/CHL/wiki/chl_print_headers), as [*chl_view()*](https://github.com/it4e/CHL/wiki/chl_view) calls these functions for us as standard.
+
+The view file *'hello.vw'* is then created, which is nothing really but a plain HTML file.
+
+> [*chl_view()*](https://github.com/it4e/CHL/wiki/chl_view): used to import view files, standard is to call chl_set_default_headers and chl_print_headers.
+
+
+
+
+Make sure the files are in the same folder and [compile](#compileandlink) with the following command:
+
+```bash
+gcc main.c -lchl -L/usr/lib/chl -o index.chl
+```
+
+Once again, output
+
+```bash
+Hello World!
+```
