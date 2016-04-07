@@ -2,6 +2,12 @@ This is the standard Application Programming Interface for CHL. This page lists 
 
 Click on any of the functions to view a more detailed page of them.
 
+### Related Pages
+
+- [Setup](https://github.com/it4e/CHL/wiki/Setup)<br />
+- [Tutorial](https://github.com/it4e/CHL/wiki/Tutorial)<br />
+- [Contribute](https://github.com/it4e/CHL/wiki/Contribute)
+
 
 ***
 # API
