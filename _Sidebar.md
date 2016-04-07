@@ -4,4 +4,4 @@ See [contribute](https://github.com/it4e/CHL/wiki/Contribute).
 
 [Setup](https://github.com/it4e/CHL/wiki/Setup).
 [API](https://github.com/it4e/CHL/wiki/).
-How to use CHL: [tutorial](https://github.com/it4e/CHL/wiki/Tutorial).
+[Tutorial](https://github.com/it4e/CHL/wiki/Tutorial).
