@@ -24,8 +24,8 @@ Click on any of the functions to view a more detailed page of them.
 
 #### CHL standard inline functions
 
-- [import()](https://github.com/it4e/CHL/wiki/inline_import
-- [print()](https://github.com/it4e/CHL/wiki/inline_print
+- [import()](https://github.com/it4e/CHL/wiki/inline_import)
+- [print()](https://github.com/it4e/CHL/wiki/inline_print)
 
 #### Cookies
 
