@@ -18,7 +18,7 @@ The *chl_set_cookie* function is used to set the cookie *[name]* with the value 
 
 - name: the name of the cookie.
 - value: the value of the cookie.
-- expires: lifetime of cookie in format: *Wdy, DD-Mon-YYYY HH:MM:SS GMT*
+- expires: lifetime of cookie in format: *Wdy, DD-Mon-YYYY HH:MM:SS GMT*.
 
 ### Return value
 
