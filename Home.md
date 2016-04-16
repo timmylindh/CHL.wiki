@@ -35,7 +35,6 @@ Click on any of the functions to view a more detailed page of them.
 
 #### Error handling
 
-- [chl_error_append()](https://github.com/it4e/CHL/wiki/chl_error_append)
 - [chl_print_errors()](https://github.com/it4e/CHL/wiki/chl_print_errors)
 
 #### HTTP Headers
