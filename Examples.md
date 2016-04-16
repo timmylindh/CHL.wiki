@@ -58,12 +58,12 @@ void sum(char * args) {
     int num1, num2;
 
     // Do nothing if form-data has not been sent
-    if(! post("submit")
+    if(! chl_post("submit")
         return;
 
     // Get POST data in text form, and convert to integer
-    num1 = atoi(post("num1"));
-    num2 = atoi(post("num2"));
+    num1 = atoi(chl_post("num1"));
+    num2 = atoi(chl_post("num2"));
 
     printf("%d", num1 + num2);
 }
