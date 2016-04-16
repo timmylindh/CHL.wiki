@@ -12,7 +12,7 @@ char * chl_get_header(char * name);
 
 ### Description
 
-The *chl_get_header* function is used to get the *header* associated with the *[name]*. Works only on headers that you have set yourself.
+The *chl_get_header* function is used to get the *header* associated with the *[name]*.
 
 ### Arguments
 
