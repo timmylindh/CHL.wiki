@@ -19,11 +19,11 @@ This is for those of you who use a distribution of Linux, whether Ubuntu, Debian
 
 ### <a name="apacheenablecgi">1. Enable CGI</a>
 
-First you will want to enable CGI scripts in the Apache2 configuration file (*/etc/apache2/apache2.conf*).
+First you will want to enable CGI scripts in the Apache2 sites-available configuration file (*/etc/apache2/sites-available/default*). *Might be '000-default.conf', or any other name on your system. Might even be the default Apache2 configuration file.*
 
 
 ```bash
-vim /etc/apache2/apache2.conf
+vim /etc/apache2/sites-available/default
 ```
 Look for a line that says: *"\<Directory /var/www/>"*. Add the following inside of it:
 
