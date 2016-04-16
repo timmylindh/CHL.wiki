@@ -81,7 +81,7 @@ Issue the following command to finish the installation process. (Make sure to ru
 sudo make install
 ```
 
-This will compile all the files inside *'core/*'* to their corresponding object files. The object files will then be smashed into a statically linked library (*'libchl.a'*), which is then copied into '*/usr/lib/chl/.*'. The standard CHL header *'chl.h'* is also moved, to '*/usr/include/chl/.*'
+This will compile all the files inside *'core/*'*, as well as any *plugin files*, to their corresponding object files. The object files will then be smashed into a linked library (*'libchl.so'*), which is then copied into '*/usr/lib/chl/.*'. The standard CHL header *'chl.h'* is also moved, to '*/usr/include/chl/.*'
 
 ### <a name="apacheconfig">(4.) Configuartion</a>
 
