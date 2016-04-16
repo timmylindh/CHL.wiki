@@ -13,12 +13,19 @@ Click on any of the functions to view a more detailed page of them.
 ***
 # API
 
-#### CHL inline functions
+#### CHL functions for inline handling
 
 - [chl_func()](https://github.com/it4e/CHL/wiki/chl_func)
 - [chl_func_append()](https://github.com/it4e/CHL/wiki/chl_func_append)
 - [chl_get_args()](https://github.com/it4e/CHL/wiki/chl_get_args)
 - [chl_next_arg()](https://github.com/it4e/CHL/wiki/chl_next_arg)
+- [chl_next_argf()](https://github.com/it4e/CHL/wiki/chl_next_argf)
+- [chl_next_argi()](https://github.com/it4e/CHL/wiki/chl_next_argi)
+
+#### CHL standard inline functions
+
+- [import()](https://github.com/it4e/CHL/wiki/inline_import
+- [print()](https://github.com/it4e/CHL/wiki/inline_print
 
 #### Cookies
 
@@ -41,10 +48,15 @@ Click on any of the functions to view a more detailed page of them.
 #### POST and GET data
 
 - [chl_get()](https://github.com/it4e/CHL/wiki/chl_get)
+- [chl_getf()](https://github.com/it4e/CHL/wiki/chl_getf)
+- [chl_geti()](https://github.com/it4e/CHL/wiki/chl_geti)
 - [chl_post()](https://github.com/it4e/CHL/wiki/chl_post)
+- [chl_postf()](https://github.com/it4e/CHL/wiki/chl_post)
+- [chl_posti()](https://github.com/it4e/CHL/wiki/chl_post)
 
 #### Views and view components
 
 - [chl_import()](https://github.com/it4e/CHL/wiki/chl_import)
 - [chl_view()](https://github.com/it4e/CHL/wiki/chl_view)
+
 
