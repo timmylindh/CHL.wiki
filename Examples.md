@@ -61,7 +61,7 @@ void sum(char * args) {
     if(! chl_post("submit")
         return;
 
-    // Get POST data in text form, and convert to integer
+    // Get POST data in integer form
     num1 = chl_posti("num1");
     num2 = chl_posti("num2");
 
