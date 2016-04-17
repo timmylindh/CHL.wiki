@@ -62,8 +62,8 @@ void sum(char * args) {
         return;
 
     // Get POST data in text form, and convert to integer
-    num1 = atoi(chl_post("num1"));
-    num2 = atoi(chl_post("num2"));
+    num1 = chl_posti("num1");
+    num2 = chl_posti("num2");
 
     printf("%d", num1 + num2);
 }
