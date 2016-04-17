@@ -20,7 +20,7 @@ The *chl_postf* function is used to fetch the value converted to a float of the 
 
 ### Return value
 
-On success: *POST variable value converted to float*, *0* if POST variable is not defined or *-1* if conversion to float could not be done.
+On success: *POST variable value converted to float*, *-1* if conversion to float could not be done or an error occurred.
 
 ***
 
