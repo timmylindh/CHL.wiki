@@ -20,7 +20,7 @@ The *chl_next_argi* function is used to get the next argument converted to an in
 
 ### Return value
 
-The converted integer value of argument, *0* if function has reached last argument or *-1* if conversion to integer could not be done.
+The converted integer value of argument, *-1* if last argument is reached, if conversion to integer could not be done or if an error occurred.
 
 ***
 
