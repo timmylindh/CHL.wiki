@@ -50,8 +50,8 @@ Click on any of the functions to view a more detailed page of them.
 - [chl_getf()](https://github.com/it4e/CHL/wiki/chl_getf)
 - [chl_geti()](https://github.com/it4e/CHL/wiki/chl_geti)
 - [chl_post()](https://github.com/it4e/CHL/wiki/chl_post)
-- [chl_postf()](https://github.com/it4e/CHL/wiki/chl_post)
-- [chl_posti()](https://github.com/it4e/CHL/wiki/chl_post)
+- [chl_postf()](https://github.com/it4e/CHL/wiki/chl_postf)
+- [chl_posti()](https://github.com/it4e/CHL/wiki/chl_posti)
 
 #### Views and view components
 
