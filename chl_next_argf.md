@@ -20,7 +20,7 @@ The *chl_next_argf* function is used to get the next argument converted to a flo
 
 ### Return value
 
-The converted float value of argument, *0* if function has reached last argument or *-1* if conversion to float could not be done.
+The converted float value of argument, *-1* if last argument is reached, if conversion to float could not be done or if an error occurred.
 
 ***
 
