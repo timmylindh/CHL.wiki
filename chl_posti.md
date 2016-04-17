@@ -20,7 +20,7 @@ The *chl_posti* function is used to fetch the value converted to an integer of t
 
 ### Return value
 
-On success: *POST variable value converted to integer*, *0* if POST variable is not defined or *-1* if conversion to integer could not be done.
+On success: *POST variable value converted to integer*, *-1* if variable is not defined, if conversion to integer could not be done or if an error occurred.
 
 ***
 
