@@ -20,7 +20,7 @@ The *chl_getf* function is used to fetch the value converted to a float of the *
 
 ### Return value
 
-On success: *GET variable value converted to float*, *-1* if conversion to float could not be done or an error occurred.
+On success: *GET variable value converted to float*, *-1* if variable is not defined, if conversion to float could not be done or if an error occurred.
 
 ***
 
