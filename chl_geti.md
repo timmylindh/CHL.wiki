@@ -20,7 +20,7 @@ The *chl_geti* function is used to fetch the value converted to an integer of th
 
 ### Return value
 
-On success: *GET variable value converted to integer*, *-1* if conversion to integer could not be done or an error occurred.
+On success: *GET variable value converted to integer*, *-1* if variable is not defined, if conversion to integer could not be done or if an error occurred.
 
 ***
 
