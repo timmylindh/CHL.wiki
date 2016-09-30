@@ -38,7 +38,7 @@ Takes two numbers from POST and outputs their sum.
     <{sum();}>
     <form method="post" action="">
         <input type="text" name="num1" />
-        <input type="text" name="sum2" />
+        <input type="text" name="num2" />
         <input type="submit" name="submit" value="Calculate" />
     </form>
 </body>
