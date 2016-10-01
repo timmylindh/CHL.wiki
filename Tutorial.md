@@ -4,7 +4,7 @@ The first section is a quick introduction to let you know what *CHL* is all abou
 
 Before you start reading this tutorial, make sure you have CHL installed and that everything is properly set up. [Setting up CHL](https://github.com/it4e/CHL/wiki/Setup).
 
-See [FastCGI](https://github.com/it4e/CHL/wiki/FastCGI) if you want to use CHL with FastCGI. Everything in this tutorial will work with FastCGI as well.
+See [FastCGI](https://github.com/it4e/CHL/wiki/FastCGI) if you want to use CHL with FastCGI. Everything in this tutorial, however, will also work with FastCGI as well, so make sure you do not skip this.
 ## <a name="contents">Contents</a>
 
 > #### [Introduction](#intro)
