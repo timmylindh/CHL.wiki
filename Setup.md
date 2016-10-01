@@ -4,6 +4,7 @@ This is a detailed post on how to install and configure CHL on your system. As o
 > #### [Linux](#linux)
   - [Apache2](#apache2)
       - [Enable CGI](#apacheenablecgi)
+      - [Enable FastCGI](#apacheenablefastcgi)
       - [Download Files](#apachedownload)
         - [Git](#apachedownloadgit)
         - [Manually](#apachemandownload)
@@ -19,13 +20,13 @@ This is for those of you who use a distribution of Linux, whether Ubuntu, Debian
 
 ### <a name="apacheenablecgi">1. Enable CGI</a>
 
-First you will want to enable CGI scripts in the Apache2 sites-available configuration file (*/etc/apache2/sites-available/default*). *Might be '000-default.conf', or any other name on your system. Might even be the default Apache2 configuration file.*
+First you will want to enable CGI scripts in the Apache2 configuration file. Look through the file *etc/apache2/apache2.conf* until you find a line that says: *"\<Directory /var/www/>"*.
 
 
 ```bash
-vim /etc/apache2/sites-available/default
+vim /etc/apache2/apache2.conf
 ```
-Look for a line that says: *"\<Directory /var/www/>"*. Add the following inside of it:
+Add the following inside of *"\<Directory /var/www/>"*:
 
 ```bash
 Options +ExecCGI
@@ -46,6 +47,41 @@ Restart Apache and you are good to go.
 ```bash
 service apache2 restart
 ```
+
+### <a name="apacheenablefastcgi">(1). Enable FastCGI</a>
+
+We will be using the Apache *mod_fastcgi* module, and the first thing we will want to do is install it.
+
+> Ubuntu
+
+```bash
+sudo apt-get install libapache2-mod-fastcgi
+```
+
+After the installation has complete we need to configure Apache2 to enable the FastCGI module.
+
+Edit the file */etc/apache2/apache2.conf*, and add this text anywhere on a new line:
+
+```bash
+LoadModule fastcgi_module modules/mod_fastcgi.so
+```
+
+You also want to look for a line that says *"\<Directory /var/www/>"* and add the following into the block:
+
+```bash
+Options +ExecCGI
+<IfModule fastcgi_module>
+  AddHandler fastcgi-script .chl .fchl # DONT USE .chl ON BOTH CGI AND FastCGI
+</IfModule>
+```
+
+Lastly, you will need to issue the following commands to enable the settings
+```bash
+a2enmod fastcgi
+service apache2 restart
+```
+
+https://wiki.archlinux.org/index.php/Apache_and_FastCGI
 
 ### <a name="apachedownload">2. Download Files</a>
 
