@@ -6,3 +6,4 @@ See [contribute](https://github.com/it4e/CHL/wiki/Contribute).
 [API](https://github.com/it4e/CHL/wiki/).
 [Tutorial](https://github.com/it4e/CHL/wiki/Tutorial).
 [Examples](https://github.com/it4e/CHL/wiki/Examples).
+[FastCGI](https://github.com/it4e/CHL/wiki/FastCGI).
