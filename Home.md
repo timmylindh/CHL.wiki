@@ -37,6 +37,11 @@ Click on any of the functions to view a more detailed page of them.
 
 - [chl_print_errors()](https://github.com/it4e/CHL/wiki/chl_print_errors)
 
+#### FastCGI
+
+- [chl_fcgi_init()](https://github.com/it4e/CHL/wiki/chl_fcgi_init)
+- [chl_fcgi_next()](https://github.com/it4e/CHL/wiki/chl_fcgi_next)
+
 #### HTTP Headers
 
 - [chl_get_header()](https://github.com/it4e/CHL/wiki/chl_get_header)
