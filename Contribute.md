@@ -56,7 +56,7 @@ This folder will contain all of the files related to the plugin.
 Inside of your newly created folder you should create two additional folders:
 
 > **src**: will contain all of the source files and *non-applicable* header files.<br>
-> **libs**: will contain all of the external libraries needed for the plugin, for instance *libmysql* if you were creating a *MySQL plugin*.
+> **libs**: will contain a makefile and the source files for creating any external libraries that are needed. See *chl/plugins* for examples.
 
 When I say that the *src* folder should contain only the *non-applicable* header files, I mean the header files declaring **all** of the functions and variables in the source files. You will be creating a separate header file for all of the functions only *made for production*, which will be put directly into the *plugin folder*.
 
