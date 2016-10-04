@@ -21,7 +21,7 @@ The inline *CHL* function *print* is used to output strings *[str1]*. Note that 
 
 ### Return value
 
-None.
+No return value.
 
 ***
 
