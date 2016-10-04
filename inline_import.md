@@ -20,7 +20,7 @@ The inline *CHL* function *import* is used to fetch the contens of a file *[path
 
 ### Return value
 
-None.
+No return value.
 
 ***
 
