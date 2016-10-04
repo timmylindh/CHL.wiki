@@ -14,6 +14,8 @@ Click on any of the functions to view a more detailed page of them.
 ***
 # API
 
+## \<chl/chl.h\>
+
 #### CHL functions for inline handling
 
 - [chl_func()](https://github.com/it4e/CHL/wiki/chl_func)
@@ -63,5 +65,27 @@ Click on any of the functions to view a more detailed page of them.
 
 - [chl_import()](https://github.com/it4e/CHL/wiki/chl_import)
 - [chl_view()](https://github.com/it4e/CHL/wiki/chl_view)
+
+## \<chl/mysql.h\>
+
+#### Configuration
+
+- [chl_mysql_toggle_errors()](https://github.com/it4e/CHL/wiki/chl_mysql_toggle_errors)
+
+#### Connection and database handling
+
+- [chl_mysql_db()](https://github.com/it4e/CHL/wiki/chl_mysql_db)
+- [chl_mysql_close()](https://github.com/it4e/CHL/wiki/chl_mysql_close)
+- [chl_mysql_connect()](https://github.com/it4e/CHL/wiki/chl_mysql_connect)
+
+
+#### Query handling
+
+- [chl_mysql_free_result()](https://github.com/it4e/CHL/wiki/chl_mysql_free_result)
+- [chl_mysql_next_row()](https://github.com/it4e/CHL/wiki/chl_mysql_next_row)
+- [chl_mysql_num_rows()](https://github.com/it4e/CHL/wiki/chl_mysql_num_rows)
+- [chl_mysql_query()](https://github.com/it4e/CHL/wiki/chl_mysql_query)
+
+
 
 
