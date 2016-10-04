@@ -33,8 +33,6 @@ _main.c_
 #include <stdio.h>
 
 int main() {
-    int sum;
-
     chl_set_default_headers();
     chl_print_headers();
     
