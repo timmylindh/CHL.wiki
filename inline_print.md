@@ -49,3 +49,29 @@ _index.vw_ (view file)
 ....
 ```
 Output: `.... <body> Hello world! </body> ....`
+
+#### Example 2, Multiple strings
+
+
+_main.c_
+
+```c 
+#include <chl/chl.h>
+#include <stdio.h>
+
+int main() {
+    // Import view file
+    chl_view("index.vw");
+}
+```
+
+_index.vw_ (view file)
+
+```html
+....
+<body>
+<{ print("Hello world!", " My name is Peter."); }>
+</body>
+....
+```
+Output: `.... <body> Hello world! My name is Peter. </body> ....`
