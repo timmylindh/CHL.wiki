@@ -321,7 +321,7 @@ Output: `.... Hello ....`
 
 Apart from the *standard inline functions*, you are also able to create your own functions. The CHL function must be of the following type:
 
-A CHL function may not return anything (void), and must have a *char \* args* as an argument. *[args]* will then be passed the *inline arguments* by the parser, if any.
+A CHL function may not return anything (void), and must have a _char \* args_ as an argument. *[args]* will then be passed the *inline arguments* by the parser, if any.
 
 ```c
 void function(char * args)
@@ -361,7 +361,12 @@ _index.vw_ *(View file)*
 
 ```html
 <body>
-    <{ print_hello(); print_hello(); print_hello(); print_hello(); }>
+    <{ 
+        print_hello(); 
+        print_hello(); 
+        print_hello(); 
+        print_hello(); 
+    }>
 </body>
 ```
 
