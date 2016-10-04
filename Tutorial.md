@@ -33,6 +33,7 @@ See [FastCGI](https://github.com/it4e/CHL/wiki/FastCGI) if you want to use CHL w
   - [Syntax](#chlfuncssyntax)
   - [Standard Inline Funcitons](#chlfuncsstandard)
   - [Creating Your Own Functions](#chlfuncscreate)
+  - [Parsing Arguments](#chlfuncsarguments)
 
 ## <a name="intro">Introduction</a>
 
@@ -260,7 +261,8 @@ First of all we create a controller file *'main.c'* which imports the view file 
 
 The view file *'hello.vw'* is then created, which is nothing really but a plain HTML file.
 
-> [*chl_view()*](https://github.com/it4e/CHL/wiki/chl_view): used to import view files, standard is to call chl_set_default_headers and chl_print_headers.
+> [*chl_view()*](https://github.com/it4e/CHL/wiki/chl_view): used to import view files, standard is to call chl_set_default_headers and chl_print_headers.<br />
+> [*chl_import()*](https://github.com/it4e/CHL/wiki/chl_import): used to import view files, does not call chl_set_default_headers and chl_print_headers.
 
 
 
@@ -373,4 +375,59 @@ _index.vw_ *(View file)*
 Output: `Hello Hello Hello Hello`
 
 
+### <a name="chlfuncsarguments">Parsing Arguments</a>
 
+Inline functions may also take arguments of their own. The arguments are passed to the *[args]* variable in a special format that may be parsed by utilizing some of the *CHL functions*. See the [API](https://github.com/it4e/CHL/wiki) for all of them.
+
+The most simple one is the function [chl_get_args](https://github.com/it4e/CHL/wiki/chl_get_args), which has the following declaration:
+
+```c
+char chl_get_args(char *(** arguments), char * args);
+```
+
+Where *[arguments]* is the address of a _char **_ variable, and *[args]* is the variable passed by the parser. The function fills the *[arguments]* array with all of the inline arguments passed to the function. The *return value* is the number of arguments.
+
+You may access these arguments by *index*, *arguments[0]* for first argument, *arguments[1]* for the second argument and so on.
+
+As always, an example:
+
+_main.c_ *(Controller file)*
+
+```c
+#include <chl/chl.h>
+
+// Inline function to print arguments
+void print_args(char * args) {
+    char ** arguments; // Arguments array
+    char nargs; // Number of arguments
+    
+    // Fetch arguments
+    nargs = chl_get_args(&arguments, args); 
+
+    // Output arguments
+    int i;
+    for(i = 0; i < nargs; i++)
+        printf("%s", arguments[i]);
+}
+
+int main() {
+    // Make function available
+    chl_func_append("print_args", print_args);
+
+    // Call view file
+    chl_view("index.vw");
+    return 0;
+}
+```
+
+_index.vw_ *(View file)*
+
+```html
+<body>
+    <{ print_args("You", " are", " a", " noob"); }>
+</body>
+```
+
+Output: `You are a noob`
+
+See also: [chl_next_arg()](https://github.com/it4e/CHL/wiki/chl_next_arg), [chl_next_argf()](https://github.com/it4e/CHL/wiki/chl_next_argf), [chl_next_argi()](https://github.com/it4e/CHL/wiki/chl_next_argi)
