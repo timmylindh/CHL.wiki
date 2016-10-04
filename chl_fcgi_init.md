@@ -18,13 +18,14 @@ Note that *chl_fcgi_next* calls this function automatically, so there is no need
 
 ### Arguments
 
-None.
+No arguments.
 
 ### Return value
 
-None.
+No return value.
 
 ***
 
 ### Examples
 
+None.
