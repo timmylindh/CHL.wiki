@@ -20,7 +20,7 @@ The *chl_view* function is used to fetch the contens of a *view file* [path], as
 
 ### Return value
 
-None.
+No return value.
 
 ***
 
