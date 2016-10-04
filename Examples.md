@@ -1,6 +1,6 @@
 This page provides you with several examples of how *CHL* may and can be used.
 
-See the [tutorial](https://github.com/it4e/CHL/Tutorial) for a guide on how to use *CHL* properly. Also see [FastCGI](https://github.com/it4e/CHL/FastCGI), on how to use CHL with *FastCGI*.
+See the [tutorial](https://github.com/it4e/CHL/wiki/Tutorial) for a guide on how to use *CHL* properly. Also see [FastCGI](https://github.com/it4e/CHL/wiki/FastCGI), on how to use CHL with *FastCGI*.
 
 
 ### Simple Hello World Application
