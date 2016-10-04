@@ -14,7 +14,7 @@ This is a detailed post on how to install and configure CHL on your system. As o
   
 ## <a name="linux">Linux</a>
 
-This is for those of you who use a distribution of Linux, whether Ubuntu, Debian or Fedora, this will work for all Linux distributions. A little knowledge of how to use the Terminal and how to navigate the filesystem might be a good thing to have in your bagage, although not required to follow this guide.
+This is for those of you who use a distribution of Linux. A little knowledge on how to use the Terminal and how to navigate the filesystem might be a good thing to have in your bagage, although not required to follow this guide.
 
 ## Apache2
 
