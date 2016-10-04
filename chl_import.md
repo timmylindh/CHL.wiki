@@ -20,7 +20,7 @@ The *chl_import* function is used to fetch the contens of a *view file* [path].
 
 ### Return value
 
-None.
+No return value.
 
 ***
 
