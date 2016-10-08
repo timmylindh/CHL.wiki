@@ -19,6 +19,31 @@ See the [tutorial](https://github.com/it4e/CHL/wiki/Tutorial) for a guide on how
 
 ```c
 #include <chl/chl.h>
+#include <chl/fcgi.h>
+
+int main() {
+    while(chl_fcgi_next())
+        chl_view("index.vw");
+}
+```
+Output: `Hello world!`
+
+### Hello World, FastCGI
+
+> *index.vw (view  file)*
+
+```html
+...
+<body>
+    <{print("Hello world!");}>
+</body>
+...
+```
+
+> *index.c (controller file)*
+
+```c
+#include <chl/chl.h>
 
 int main() {
     chl_view("index.vw");
