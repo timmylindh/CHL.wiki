@@ -49,7 +49,7 @@ int main() {
         chl_view("test.vw");  
 }
 ```
-Output: `This is the CHL FastCGI implementation`
+Output: `This is the CHL FastCGI implementation.`
 
 ### Addition of two integers from POST method
 
