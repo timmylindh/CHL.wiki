@@ -7,6 +7,7 @@ See the [tutorial](https://github.com/it4e/CHL/wiki/Tutorial) for a guide on how
 > #### [FastCGI Example](#fastcgi)
 > #### [Addition of two integers, POST method](#addpost)
 
+## Examples
 ### <a name="helloworld">Simple Hello World Application</a>
 
 > *index.vw (view  file)*
