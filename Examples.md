@@ -19,11 +19,9 @@ See the [tutorial](https://github.com/it4e/CHL/wiki/Tutorial) for a guide on how
 
 ```c
 #include <chl/chl.h>
-#include <chl/fcgi.h>
 
 int main() {
-    while(chl_fcgi_next())
-        chl_view("index.vw");
+    chl_view("index.vw");
 }
 ```
 Output: `Hello world!`
@@ -44,9 +42,11 @@ Output: `Hello world!`
 
 ```c
 #include <chl/chl.h>
+#include <chl/fcgi.h>
 
 int main() {
-    chl_view("index.vw");
+    while(chl_fcgi_next())
+        chl_view("index.vw");  
 }
 ```
 Output: `Hello world!`
