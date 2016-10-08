@@ -51,7 +51,7 @@ int main() {
 ```
 Output: `This is the CHL FastCGI implementation.`
 
-### Addition of two integers from POST method
+### Addition of two integers, POST method
 
 Takes two numbers from POST and outputs their sum.
 
