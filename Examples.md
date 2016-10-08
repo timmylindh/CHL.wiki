@@ -2,8 +2,12 @@ This page provides you with several examples of how *CHL* may and can be used.
 
 See the [tutorial](https://github.com/it4e/CHL/wiki/Tutorial) for a guide on how to use *CHL* properly. Also see [FastCGI](https://github.com/it4e/CHL/wiki/FastCGI), on how to use CHL with *FastCGI*.
 
+## Contents 
+> #### [Simple Hello World Application](#helloworld)
+> #### [FastCGI Example](#fastcgi)
+> #### [Addition of two integers, POST method](#addpost)
 
-### Simple Hello World Application
+### <a name="helloworld">Simple Hello World Application</a>
 
 > *index.vw (view  file)*
 
@@ -26,7 +30,7 @@ int main() {
 ```
 Output: `Hello world!`
 
-### FastCGI example
+### <a name="fastcgi">FastCGI Example</a>
 
 > *test.vw (view  file)*
 
@@ -51,7 +55,7 @@ int main() {
 ```
 Output: `This is the CHL FastCGI implementation.`
 
-### Addition of two integers, POST method
+### <a name="addpost">Addition of two integers, POST method</a>
 
 Takes two numbers from POST and outputs their sum.
 
