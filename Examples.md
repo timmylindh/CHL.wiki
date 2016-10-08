@@ -26,14 +26,14 @@ int main() {
 ```
 Output: `Hello world!`
 
-### Hello World, FastCGI
+### FastCGI example
 
-> *index.vw (view  file)*
+> *test.vw (view  file)*
 
 ```html
 ...
 <body>
-    <{print("Hello world!");}>
+    <{print("This is the CHL FastCGI implementation.");}>
 </body>
 ...
 ```
@@ -46,10 +46,10 @@ Output: `Hello world!`
 
 int main() {
     while(chl_fcgi_next())
-        chl_view("index.vw");  
+        chl_view("test.vw");  
 }
 ```
-Output: `Hello world!`
+Output: `This is the CHL FastCGI implementation`
 
 ### Addition of two integers from POST method
 
