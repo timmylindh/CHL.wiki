@@ -88,7 +88,7 @@ void sum(char * args) {
     int num1, num2;
 
     // Do nothing if form-data has not been sent
-    if(! chl_post("submit")
+    if(! chl_post("submit"))
         return;
 
     // Get POST data in integer form
