@@ -34,7 +34,7 @@ _main.c_
 #include <stdio.h>
 
 void print(char * args) {
-    char * arg = chl_next_arg();
+    char * arg = chl_next_arg(args);
     fputs(arg, stdout);
 }
 
