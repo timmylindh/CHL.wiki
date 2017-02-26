@@ -14,6 +14,7 @@ It is recommended that you have read the [tutorial](https://github.com/it4e/CHL/
 
 > #### [Features and Plugins](#featuresandplugins)
    - [Directory Structure](#dirstructure)
+   - [Makefile](#makefile)
    - [Rules and Regulations](#rulesandregulations)
 
 ## <a name="contributingtochl">Contributing to CHL</a>
@@ -59,6 +60,8 @@ Inside of your newly created folder you should create two additional folders.
 > **libs**: will contain any external libraries that are needed.
 
 When I say that the *src* folder should contain only the *non-applicable* header files, I mean the header files declaring **all** of the functions and variables in the source files. You will be creating a separate header file for all of the functions only *made for production*, which will be put directly into the *plugin folder*.
+
+##### <a name="makefile">Makefile (Compilation of source files)</a>
 
 You should also create a *makefile* in your main plugin directory. This makefile should compile all of the source files of *src/* and move the object files to a folder called *cmp* located right in the root folder of chl (created by CHL automatically at compile time). The makefile is then executed by the CHL install script.
 
