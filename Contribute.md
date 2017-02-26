@@ -60,7 +60,7 @@ Inside of your newly created folder you should create two additional folders.
 
 When I say that the *src* folder should contain only the *non-applicable* header files, I mean the header files declaring **all** of the functions and variables in the source files. You will be creating a separate header file for all of the functions only *made for production*, which will be put directly into the *plugin folder*.
 
-You should also create a *makefile* in your main plugin directory. This makefile should compile all of the source files of *src/* and move the object files to a folder called *cmp* located right in the root folder of chl (created by CHL automatically at compile time).
+You should also create a *makefile* in your main plugin directory. This makefile should compile all of the source files of *src/* and move the object files to a folder called *cmp* located right in the root folder of chl (created by CHL automatically at compile time). The makefile is then executed by the CHL install script.
 
 Make sure you are compiling the source files using the *-c, -Wall, -Werror, -fPIC flags*. These are required for the object files to work with the final library.
 
