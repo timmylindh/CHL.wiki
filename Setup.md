@@ -123,7 +123,9 @@ or for *FastCGI*:
 sudo make TYPE=FCGI install
 ```
 
-This will compile all the files inside *'core/'*, as well as any *plugin files*, to their corresponding object files. The object files will then be smashed into a linked library (*'libchl.so'*), which is then copied into '*/usr/lib/chl/.*'. The standard CHL header *'chl.h'* is also moved, to '*/usr/include/chl/.*'
+*Set the variable PLUGINS to FALSE: PLUGINS=FALSE, if you do not want any plugins to be installed.*
+
+This will compile all the files inside *'core/'*, as well as any *plugin files* if not *PLUGINS* is set to *FALSE*, to their corresponding object files. The object files will then be smashed into a linked library (*'libchl.so'*), which is then copied into '*/usr/lib/chl/.*'. The standard CHL header *'chl.h'* is also moved, to '*/usr/include/chl/.*'
 
 ### <a name="apacheconfig">(4.) Configuartion</a>
 
