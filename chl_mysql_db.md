@@ -26,6 +26,7 @@ No return value.
 
 ### Examples
 
+_main.c_
 ```c
 #include <chl/chl.h>
 #include <chl/mysql.h>
