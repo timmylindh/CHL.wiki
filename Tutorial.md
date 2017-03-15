@@ -73,7 +73,7 @@ A typical CHL web application may look something like this.
 
 > *Controller file: 'main.c' (compiled to 'main.chl')*
 
-```c++
+```c
 #include <chl/chl.h>
 
 // Function to import component view file, called by view
