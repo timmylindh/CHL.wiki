@@ -166,7 +166,7 @@ gcc main.c funcs.c -lchl -L/usr/lib/chl -o index.chl
 
 ### <a name="astepintherightdirection">A Step in the right direction</a>
 
-A good starting program has been the well known *”Hello world”*-program for a very good while now. In this tutorial we will follow the same praxis and write our own version of  the *”Hello world”* program. This program will be very simple and you will not see anything to fancy, *but do not distrust*, writing a ”Hello world” program is a very good step in the right direction.
+A good starting program has been the well known *”Hello world”*-program for a very good while now. In this tutorial we will follow the same standard and write our own version of  the *”Hello world”* program. This program will be very simple and you will not see anything too fancy, *but do not distrust*, writing a ”Hello world” program is a very good step in the right direction.
 
 This program will have a very basic structure for simplicity and to give you a deeper understanding of the *underlying implementation of CHL*. The program will consist of a standard [*CHL Controller file*](#controllerfile), which will output the standard *HTTP headers* and the text line *'Hello world!'*.
 
